@@ -1,4 +1,4 @@
-# 🔒 AppLock
+# AppLock
 
 **Password-protect any app on Windows 11.** Put a lock on games, chats, browsers —
 anything. When a locked app opens, AppLock pauses it and asks for your password or
@@ -45,15 +45,6 @@ Requires [Python 3](https://www.python.org/downloads/) on Windows 10/11.
 py -m pip install -r requirements.txt
 py AppLock.py
 ```
-
-## Build your own .exe
-
-```bash
-py -m pip install pyinstaller
-py -m PyInstaller --noconfirm --onefile --windowed --name AppLock --icon applock.ico --hidden-import pystray._win32 --collect-all winrt AppLock.py
-```
-
-The finished `AppLock.exe` appears in the `dist` folder.
 
 ---
 
