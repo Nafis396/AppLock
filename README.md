@@ -64,5 +64,4 @@ it. Settings, icons and history are stored in `%APPDATA%\AppLock`.
 
 ## License
 
-[MIT](LICENSE) — free to use, change and share. Remember to put your name in the
-`LICENSE` file.
+Copyright © 2026 Showaib Abdullah Nafis. All rights reserved. You may download and use AppLock for free, but you may not copy, change, or share it without permission.
