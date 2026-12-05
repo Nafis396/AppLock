@@ -1,0 +1,113 @@
+APPLOCK - FULL FEATURE LIST
+Password-protect any app on Windows 11
+==================================================
+
+
+1. LOCKING APPS
+---------------
+- Scans your PC automatically when you open AppLock and shows every app as a
+  medium-size icon (desktop programs, Microsoft Store apps, and apps open right now).
+- Click an icon to lock it. Click again to unlock it.
+- Locked apps turn blue and get a small padlock badge.
+- Search box to find an app quickly (Ctrl+F jumps to it).
+- "All apps" / "Locked apps" switch to see only what you've locked.
+- "Add another program..." to lock any .exe file the scan didn't find.
+- Remembers the app list and icons, so the window opens instantly next time and
+  refreshes quietly in the background.
+- Locking an app that's already open doesn't interrupt it. The lock starts the
+  next time it opens.
+- Parts of Windows itself (and AppLock) can't be locked, so you can't lock
+  yourself out of your PC.
+
+
+2. WHAT HAPPENS WHEN A LOCKED APP OPENS
+---------------------------------------
+- The app is paused straight away so it can't be used.
+- An unlock box appears on top, showing the app's own icon and name.
+- Confirm it's you  -> the app continues where it was.
+- Click Cancel      -> the app is closed.
+- Once unlocked, the app stays unlocked until you close it (or until the
+  auto re-lock time passes, if you turned that on).
+
+
+3. UNLOCK METHODS  (Settings > General > Unlock with)
+-----------------------------------------------------
+- Windows Hello (password as backup): fingerprint, face or Windows PIN.
+  A "Use password instead" button is always there.
+- Password only: just the password box. Windows Hello never starts.
+- Ask me each time: two buttons, "Windows Hello" and "Password". Nothing
+  starts until you pick one.
+- If Windows Hello isn't set up on the PC, AppLock uses the password.
+
+
+4. PASSWORD & SECURITY
+----------------------
+- Your password is never stored, only a secure scrambled (hashed) version.
+- Show/Hide button on every password box.
+- Wrong-guess pause: after 3 wrong passwords, AppLock waits 1 minute before
+  allowing more tries (can be turned off in Settings).
+- Change your password any time in Settings.
+
+
+5. PASSWORD RECOVERY
+--------------------
+- Set a security question when you first start AppLock (or later in Settings).
+- Forgot your password? Click "Forgot password?" on any unlock box, answer
+  the question, and choose a new password.
+- Answers ignore capital letters and extra spaces.
+
+
+6. AUTO RE-LOCK  (Settings > General > Re-lock apps)
+----------------------------------------------------
+- Choose: Never, 1, 5, 15, 30 minutes, or 1 hour.
+- After that time, an unlocked app locks again even if it's still open.
+
+
+7. SCHEDULES  (Settings > Schedules)
+------------------------------------
+- Lock chosen apps only at certain times, e.g. games during study hours.
+- Pick the apps, the days (Mon-Sun), and a start and end time.
+- Works across midnight (e.g. 22:00 to 02:00).
+- Turn each schedule on or off without deleting it.
+- Outside the scheduled times, those apps open normally.
+- When a schedule ends, any app it had paused is released automatically.
+
+
+8. UNLOCK HISTORY  (Settings > History)
+---------------------------------------
+- A list of every unlock attempt: date and time, app, and result.
+- Results: Unlocked, Unlocked (Hello), Wrong password, Cancelled.
+- Keeps the latest 500 entries. Clear it any time.
+
+
+9. APPEARANCE
+-------------
+- Themes: Light, Dark, or Match Windows. Changes apply instantly.
+- Sharp display on high-resolution screens.
+
+
+10. RUNNING IN THE BACKGROUND
+-----------------------------
+- Lives in the system tray as a blue padlock (near the clock).
+- Tray menu: Open AppLock, Lock all apps now, Turn off AppLock.
+- "Lock all apps now" locks every unlocked app straight away.
+- Opening AppLock or turning it off requires your password / Windows Hello.
+- Optional: start automatically when you sign in to Windows.
+- Only one copy runs at a time.
+
+
+11. WHERE THINGS ARE KEPT
+-------------------------
+- Program:  dist\AppLock.exe
+- Settings, icons, history and log:  %APPDATA%\AppLock
+
+
+12. GOOD TO KNOW
+----------------
+- AppLock keeps out family members and casual snooping. Someone who knows
+  Windows well can still get around it (for example with Task Manager).
+- Apps that run "as administrator" can only be locked if AppLock also runs
+  as administrator.
+- Last resort if you forget the password and have no recovery question:
+  end AppLock in Task Manager, delete %APPDATA%\AppLock\config.json, and
+  start AppLock again to set a new password (you'll need to re-lock your apps).

@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# PyInstaller build output (the .exe is shared as a GitHub Release instead)
+build/
+dist/
+*.spec
+
+# AppLock's own runtime data, if it ever lands in the folder
+*.log
+selftest.txt
+
+# Windows
+Thumbs.db
+desktop.ini

@@ -1,0 +1,11 @@
+# What AppLock needs to run. Install with:  py -m pip install -r requirements.txt
+psutil
+pystray
+pillow
+winrt-Windows.Security.Credentials.UI
+winrt-Windows.Foundation
+winrt-Windows.Foundation.Collections
+winrt-Windows.Storage
+
+# Only needed to build the .exe (not to run from source):
+#   py -m pip install pyinstaller
